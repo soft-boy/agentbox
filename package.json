@@ -1,0 +1,38 @@
+{
+  "name": "agentbox",
+  "version": "0.1.0",
+  "description": "Self-hosted, multi-provider agent harness modeled on Claude Managed Agents",
+  "main": "dist/index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "tsx src/cli.ts",
+    "chat": "tsx src/cli.ts chat",
+    "serve": "tsx src/cli.ts serve",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "ajv": "^8.20.0",
+    "openai": "^7.74.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agentbox": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22.14"
+  }
+}
