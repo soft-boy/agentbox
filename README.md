@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.webp" alt="Agentbox" width="100%">
+</p>
+
 # agentbox
 
 A self-hosted agent harness for Node.js, modeled on Claude Managed Agents: versioned **agents**, **environments** that tools run in, and **sessions** that exchange **events**. The model behind an agent can come from Anthropic, OpenAI, Fireworks, MiniMax or Z.ai.
